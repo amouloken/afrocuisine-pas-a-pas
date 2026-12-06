@@ -1,0 +1,33 @@
+:root{color-scheme:light;--papier:#f5ecdf;--encre:#21271d;--vert:#254735;--ocre:#a03c20;--trait:#d6c6b0;--clair:#fff8ed}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papier);color:var(--encre);font-family:system-ui,sans-serif;line-height:1.55}
+.frame{width:min(1120px,calc(100% - 34px));margin-inline:auto}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px;padding:12px 0}
+nav{display:flex;align-items:center;gap:clamp(10px,2.4vw,27px);flex-wrap:wrap}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--ocre);outline-offset:4px}
+.brand{font-weight:860;font-size:1.05rem}
+.brand span{color:var(--ocre)}
+.button{display:inline-flex;gap:13px;align-items:center;background:var(--vert);color:white;padding:.75em 1em;border-radius:10px;font-weight:720}
+.secondary{background:transparent;color:var(--vert);border:1px solid var(--vert)}
+.hero{display:grid;grid-template-columns:1fr .9fr;gap:32px;align-items:center;border-top:1px solid var(--trait);padding:26px 0 42px}
+.hero-copy{padding:10px 0}
+.hero-photo{width:100%;height:auto;max-height:490px;object-fit:cover;border-radius:24px;display:block}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.04;margin:.13em 0 .4em}
+h1{font-size:clamp(3.1rem,8vw,7.3rem);letter-spacing:-.06em}
+h1 em{color:var(--ocre);font-weight:400}
+h2{font-size:clamp(2rem,4.7vw,3.8rem);letter-spacing:-.035em}
+h3{font-size:1.55rem}
+.kicker{color:var(--ocre);text-transform:uppercase;letter-spacing:.13em;font-weight:800;font-size:.73rem}
+.hero-copy>p:not(.kicker){max-width:39ch;font-size:1.1rem;margin-bottom:1.3rem}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.recipe{border:1px solid var(--trait);border-radius:16px;overflow:hidden;background:var(--clair)}
+.recipe img{width:100%;height:auto;display:block;aspect-ratio:1.6;object-fit:cover}
+.recipe div{padding:12px 16px 16px}
+.recipe p{margin:.4em 0}
+.recipe span{color:var(--vert);font-weight:760}
+.extras{color:#514a40}
+.week{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:#dce4d6;border-radius:20px;padding:clamp(16px,4vw,42px);margin:38px 0 16px}
+footer{font-size:.84rem;color:#554b40;border-top:1px solid var(--trait)}
+@media(max-width:690px){.hero,.week{grid-template-columns:1fr}.hero{gap:16px}.bar{align-items:flex-start;flex-direction:column}.cards{grid-template-columns:1fr}.recipe img{max-height:215px}.hero-photo{max-height:310px}}
