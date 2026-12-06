@@ -7,31 +7,49 @@
 <meta name="description" content="Ateliers de cuisine africaine pour étudiants, des courses au premier repas. Essayez l’omelette gratuite.">
 <title>AfroCuisine Pas à Pas</title>
 <link rel="stylesheet" href="style.css">
+<script src="reveal.js" defer></script>
 </head>
 <body>
 <header class="frame bar">
   <a class="brand" href="./">AfroCuisine <span>Pas à Pas</span></a>
-  <nav aria-label="Navigation principale"><a href="#recettes">Recettes</a><a href="#programme">La semaine</a><a href="omelette.html" class="button secondary">Essayer un cours</a></nav>
+  <nav aria-label="Navigation principale"><a href="#recettes">Recettes</a><a href="#programme">La semaine</a><a href="#offres">Abonnements</a><a href="omelette.html" class="button secondary">Essayer un cours</a></nav>
 </header>
 <main class="frame">
   <section class="hero">
     <div class="hero-copy"><p class="kicker">Cuisine africaine pour étudiants</p><h1>Du marché<br>à ton <em>assiette.</em></h1>
     <p>Identifie les bons ingrédients, suis les gestes en images et cuisine à ton rythme, même si tu débutes.</p>
     <a class="button" href="omelette.html">Faire mon premier petit-déjeuner <span aria-hidden="true">→</span></a></div>
-    <img class="hero-photo" src="images/omelette.jpg" alt="Omelette dorée à la tomate, servie avec du pain grillé" width="480" height="480" fetchpriority="high">
+    <img class="hero-photo" src="images/omelette.jpg" alt="Omelette dorée à la tomate, servie avec du pain grillé" width="480" height="480" fetchpriority="high" data-reveal>
   </section>
   <section id="recettes">
     <p class="kicker">Les ateliers</p><h2>Une recette, une étape à la fois.</h2>
     <div class="cards">
-      <a class="recipe" href="omelette.html"><img src="images/omelette.jpg" alt="" width="480" height="480" loading="lazy"><div><p class="kicker">Cours gratuit</p><h3>Omelette tomate et oignon</h3><span>Commencer →</span></div></a>
-      <div class="recipe"><img src="images/dg.jpg" alt="" width="480" height="480" loading="lazy"><div><p class="kicker">Au programme</p><h3>Poulet DG</h3><p>Poulet, légumes et plantains dorés.</p></div></div>
-      <div class="recipe"><img src="images/eru.jpg" alt="" width="480" height="480" loading="lazy"><div><p class="kicker">Au programme</p><h3>Éru camerounais</h3><p>Reconnais les feuilles et apprends à les cuisiner.</p></div></div>
+      <a class="recipe" href="omelette.html"><img src="images/omelette.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Cours gratuit</p><h3>Omelette tomate et oignon</h3><span>Commencer →</span></div></a>
+      <a class="recipe" href="#offres" aria-label="Voir les abonnements pour le poulet DG"><img src="images/dg.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Réservé aux abonnés</p><h3>Poulet DG</h3><p>Poulet, légumes et plantains dorés.</p><span>Voir les abonnements →</span></div></a>
+      <a class="recipe" href="#offres" aria-label="Voir les abonnements pour l’éru camerounais"><img src="images/eru.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Réservé aux abonnés</p><h3>Éru camerounais</h3><p>Reconnais les feuilles avant de les cuisiner.</p><span>Voir les abonnements →</span></div></a>
+      <a class="recipe" href="#offres" aria-label="Voir les abonnements pour le ndolè"><img src="images/ndole.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Réservé aux abonnés</p><h3>Ndolè au poisson fumé</h3><p>Une sauce onctueuse aux feuilles et aux arachides.</p><span>Voir les abonnements →</span></div></a>
+      <a class="recipe" href="#offres" aria-label="Voir les abonnements pour le poisson braisé"><img src="images/poisson.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Réservé aux abonnés</p><h3>Poisson braisé</h3><p>Les repères pour assaisonner et cuire le tilapia.</p><span>Voir les abonnements →</span></div></a>
+      <a class="recipe" href="#offres" aria-label="Voir les abonnements pour les haricots et plantain"><img src="images/haricots.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Réservé aux abonnés</p><h3>Haricots et plantain</h3><p>Un repas simple à préparer avec peu de matériel.</p><span>Voir les abonnements →</span></div></a>
+      <a class="recipe" href="#offres" aria-label="Voir les abonnements pour la bouillie de maïs"><img src="images/bouillie.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Réservé aux abonnés</p><h3>Bouillie de maïs</h3><p>Un petit-déjeuner chaud et sans grumeaux.</p><span>Voir les abonnements →</span></div></a>
+      <a class="recipe" href="#offres" aria-label="Voir les abonnements pour les beignets camerounais"><img src="images/beignets.jpg" alt="" width="480" height="480" loading="lazy" data-reveal><div><p class="kicker">Réservé aux abonnés</p><h3>Beignets camerounais</h3><p>De la pâte levée aux beignets dorés.</p><span>Voir les abonnements →</span></div></a>
     </div>
-    <p class="extras">Également au programme · Ndolè, poisson braisé, haricots et plantain, bouillie de maïs et beignets camerounais.</p>
   </section>
   <section class="week" id="programme">
     <div><p class="kicker">Une semaine en cuisine</p><h2>Des courses que tu réutilises.</h2><p>Un programme de sept jours avec des petits-déjeuners, des plats principaux et des idées pour utiliser les portions restantes.</p></div>
-    <div><h3>Le programme complet</h3><ul><li>Le guide PDF pour faire les courses et suivre le planning.</li><li>Les huit ateliers illustrés, avec une étape « Au marché » pour chaque recette.</li><li>Une formule annuelle prévue pour retrouver les nouvelles recettes dans ton espace et recevoir un e-mail dès leur publication.</li></ul></div>
+    <div><h3>Le programme complet</h3><ul><li>Le guide PDF pour faire les courses et suivre le planning.</li><li>Les huit ateliers illustrés, avec une étape « Au marché » pour chaque recette.</li><li>Les nouvelles recettes pendant la période d’accès et, avec ton accord, un e-mail à chaque publication.</li></ul></div>
+  </section>
+  <section id="offres" class="offers" aria-labelledby="titre-offres">
+    <p class="kicker">Abonnements</p>
+    <h2 id="titre-offres">Choisis ta durée d’accès.</h2>
+    <p>Les formules donnent accès au programme complet pendant la durée choisie.</p>
+    <ul class="price-grid">
+      <li><h3>1 semaine</h3><strong>1 €</strong></li>
+      <li><h3>2 semaines</h3><strong>2 €</strong></li>
+      <li><h3>1 mois</h3><strong>5 €</strong></li>
+      <li><h3>3 mois</h3><strong>10 €</strong></li>
+      <li class="annual"><h3>1 an</h3><strong>20 €</strong></li>
+    </ul>
+    <div class="offer-status"><p>Les inscriptions payantes ouvriront après la mise en service de l’espace membre. Tu peux déjà tester l’atelier gratuit.</p><a class="button secondary" href="omelette.html">Essayer l’omelette gratuitement</a></div>
   </section>
 </main>
 <footer class="frame bar"><span>AfroCuisine Pas à Pas</span><span>Aperçu pédagogique · Illustrations générées</span></footer>

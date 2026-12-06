@@ -98,6 +98,7 @@ try {
 } catch { /* La recette fonctionne aussi sans stockage local. */ }
 
 function render(focus = false) {
+  const photo = $("photo");
   const lesson = lessons[state.active];
   const count = lesson.steps.length;
   const savedPosition = state.positions[state.active];
@@ -143,7 +144,13 @@ function render(focus = false) {
   $("next").textContent = done ? "Recommencer" : position === count - 1 ? "Terminer la recette" : "Étape faite · Suivant";
   $("previous").onclick = () => update(position - 1);
   $("next").onclick = () => update(done ? 0 : position + 1);
-  if (focus) $("step-title").focus();
+  if (focus) {
+    $("step-title").focus();
+    if (typeof photo.animate === "function" && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      photo.getAnimations().forEach((animation) => animation.cancel());
+      photo.animate([{opacity: 0.45}, {opacity: 1}], {duration: 360, easing: "ease-out"});
+    }
+  }
 }
 
 function save() {
