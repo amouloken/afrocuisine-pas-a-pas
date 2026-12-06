@@ -8,7 +8,6 @@
 <title>AfroCuisine Pas à Pas</title>
 <link rel="stylesheet" href="style.css">
 <script src="reveal.js" defer></script>
-<script src="offres.js" defer></script>
 </head>
 <body>
 <header class="frame bar">
@@ -45,14 +44,13 @@
     <p>Les formules donnent accès au programme complet pendant la durée choisie.</p>
     <fieldset class="price-grid" aria-describedby="etat-offres">
       <legend>Durées disponibles</legend>
-      <label class="price"><input type="radio" name="duree" value="week"><span>1 semaine</span><strong>1 €</strong></label>
-      <label class="price"><input type="radio" name="duree" value="fortnight"><span>2 semaines</span><strong>2 €</strong></label>
-      <label class="price"><input type="radio" name="duree" value="month"><span>1 mois</span><strong>5 €</strong></label>
-      <label class="price"><input type="radio" name="duree" value="quarter"><span>3 mois</span><strong>10 €</strong></label>
-      <label class="price"><input type="radio" name="duree" value="year"><span>1 an</span><strong>20 €</strong></label>
+      <a class="price" href="https://afrocuisine-pas-a-pas.pages.dev/?formule=week"><span>1 semaine</span><strong>1 €</strong></a>
+      <a class="price" href="https://afrocuisine-pas-a-pas.pages.dev/?formule=fortnight"><span>2 semaines</span><strong>2 €</strong></a>
+      <a class="price" href="https://afrocuisine-pas-a-pas.pages.dev/?formule=month"><span>1 mois</span><strong>5 €</strong></a>
+      <a class="price" href="https://afrocuisine-pas-a-pas.pages.dev/?formule=quarter"><span>3 mois</span><strong>10 €</strong></a>
+      <a class="price" href="https://afrocuisine-pas-a-pas.pages.dev/?formule=year"><span>1 an</span><strong>20 €</strong></a>
     </fieldset>
-    <p id="duree-choisie" role="status" hidden></p>
-    <div class="offer-status"><p id="etat-offres">Paiements bientôt disponibles. Tu peux déjà comparer les durées et tester l’atelier gratuit.</p><a class="button secondary" href="omelette.html">Essayer l’omelette gratuitement</a></div>
+    <div class="offer-status"><p id="etat-offres">Choisis une durée pour créer ton compte ou te connecter sur AfroCuisine, puis payer sur Stripe.</p><a class="button secondary" href="omelette.html">Essayer l’omelette gratuitement</a></div>
   </section>
 </main>
 <footer class="frame bar"><span>AfroCuisine Pas à Pas</span><span>Aperçu pédagogique · Illustrations générées</span></footer>
