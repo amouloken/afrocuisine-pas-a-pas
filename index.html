@@ -8,6 +8,7 @@
 <title>AfroCuisine Pas à Pas</title>
 <link rel="stylesheet" href="style.css">
 <script src="reveal.js" defer></script>
+<script src="offres.js" defer></script>
 </head>
 <body>
 <header class="frame bar">
@@ -42,14 +43,16 @@
     <p class="kicker">Abonnements</p>
     <h2 id="titre-offres">Choisis ta durée d’accès.</h2>
     <p>Les formules donnent accès au programme complet pendant la durée choisie.</p>
-    <ul class="price-grid">
-      <li><h3>1 semaine</h3><strong>1 €</strong></li>
-      <li><h3>2 semaines</h3><strong>2 €</strong></li>
-      <li><h3>1 mois</h3><strong>5 €</strong></li>
-      <li><h3>3 mois</h3><strong>10 €</strong></li>
-      <li class="annual"><h3>1 an</h3><strong>20 €</strong></li>
-    </ul>
-    <div class="offer-status"><p>Les inscriptions payantes ouvriront après la mise en service de l’espace membre. Tu peux déjà tester l’atelier gratuit.</p><a class="button secondary" href="omelette.html">Essayer l’omelette gratuitement</a></div>
+    <fieldset class="price-grid" aria-describedby="etat-offres">
+      <legend>Durées disponibles</legend>
+      <label class="price"><input type="radio" name="duree" value="week"><span>1 semaine</span><strong>1 €</strong></label>
+      <label class="price"><input type="radio" name="duree" value="fortnight"><span>2 semaines</span><strong>2 €</strong></label>
+      <label class="price"><input type="radio" name="duree" value="month"><span>1 mois</span><strong>5 €</strong></label>
+      <label class="price"><input type="radio" name="duree" value="quarter"><span>3 mois</span><strong>10 €</strong></label>
+      <label class="price"><input type="radio" name="duree" value="year"><span>1 an</span><strong>20 €</strong></label>
+    </fieldset>
+    <p id="duree-choisie" role="status" hidden></p>
+    <div class="offer-status"><p id="etat-offres">Paiements bientôt disponibles. Tu peux déjà comparer les durées et tester l’atelier gratuit.</p><a class="button secondary" href="omelette.html">Essayer l’omelette gratuitement</a></div>
   </section>
 </main>
 <footer class="frame bar"><span>AfroCuisine Pas à Pas</span><span>Aperçu pédagogique · Illustrations générées</span></footer>

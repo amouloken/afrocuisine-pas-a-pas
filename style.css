@@ -32,11 +32,18 @@ h3{font-size:1.55rem}
 .recipe span{margin-top:auto;padding-top:.45rem}
 .recipe:hover{box-shadow:0 10px 24px #42301c25}
 .offers{padding:30px 0 42px;scroll-margin-top:12px}
-.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:12px;list-style:none;padding:0}
-.price-grid li{border:1px solid var(--trait);background:var(--clair);border-radius:14px;padding:15px}
-.price-grid li.annual{background:var(--vert);border-color:var(--vert);color:white}
-.price-grid h3{margin:0 0 .45rem;font-family:inherit;font-weight:720;font-size:1rem}
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:12px;border:0;margin:0;padding:0;min-inline-size:0}
+.price-grid legend{font-weight:720;padding:0;margin-bottom:10px}
+.price{display:grid;grid-template-columns:1fr auto;align-content:start;gap:4px 8px;border:1px solid var(--trait);background:var(--clair);border-radius:14px;padding:15px;cursor:pointer}
+.price input{grid-column:2;grid-row:1;align-self:start;margin:5px 0 0;accent-color:var(--vert)}
+.price span{grid-row:1;grid-column:1;font-weight:720}
+.price strong{grid-column:1/-1}
+.price:hover{border-color:var(--vert)}
+.price:has(:checked){background:var(--vert);border-color:var(--vert);color:white}
+.price:has(:checked) input{accent-color:#e0ad7a}
+.price:has(:focus-visible){outline:3px solid var(--ocre);outline-offset:3px}
 .price-grid strong{font-family:Georgia,serif;font-size:2rem;font-weight:500}
+#duree-choisie{color:var(--vert);font-weight:760;margin-bottom:0}
 .offer-status{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
 .offer-status p{max-width:48ch;margin:0}
 .week{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:#dce4d6;border-radius:20px;padding:clamp(16px,4vw,42px);margin:38px 0 16px}
