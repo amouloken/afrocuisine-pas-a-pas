@@ -30,6 +30,13 @@ const member = (key?: string, value?: string) => {
   return target.href;
 };
 
+async function requestLogin(email: string) {
+  const { error } = await auth.auth.signInWithOtp({
+    email, options: { emailRedirectTo: member(), shouldCreateUser: true },
+  });
+  if (error) throw error;
+}
+
 async function sendLogin(sessionId: string, email: string) {
   const claim = await admin.rpc("afro_claim_login_mail", { p_session: sessionId });
   if (claim.error) throw claim.error;
@@ -39,11 +46,11 @@ async function sendLogin(sessionId: string, email: string) {
     if (error || (!data.login_sent_at && !data.reversed_at)) throw new Error("Message en cours ou en attente");
     return;
   }
-  const { error } = await auth.auth.signInWithOtp({
-    email, options: { emailRedirectTo: member(), shouldCreateUser: true },
-  });
-  if (error) {
+  try {
+    await requestLogin(email);
+  } catch (error) {
     await admin.from("afro_stripe_orders").update({ sending_until: null }).eq("session_id", sessionId);
+    console.warn("Envoi du lien AfroCuisine reporté");
     throw error;
   }
   const result = await admin.from("afro_stripe_orders").update({
@@ -121,6 +128,30 @@ Deno.serve(async (req) => {
       });
       if (!session.url) throw new Error("Stripe Checkout sans URL");
       return json({ url: session.url });
+    }
+
+    if (action === "connexion") {
+      const input = await req.json().catch(() => null);
+      const email = typeof input?.email === "string" ? input.email.trim().toLowerCase() : "";
+      if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        return json({ error: "Adresse e-mail invalide." }, 400);
+      }
+      const order = await admin.from("afro_stripe_orders").select("session_id,login_sent_at")
+        .eq("email", email).is("reversed_at", null).gt("expires_at", new Date().toISOString())
+        .order("expires_at", { ascending: false }).limit(1).maybeSingle();
+      if (order.error) throw order.error;
+      if (order.data) {
+        try {
+          if (order.data.login_sent_at) await requestLogin(email);
+          else await sendLogin(order.data.session_id, email);
+        } catch (error) {
+          if (typeof error === "object" && error !== null && "status" in error && error.status === 429) {
+            return json({ error: "La limite d’envoi d’e-mails est atteinte. Réessaie plus tard. Ton achat reste enregistré." }, 429);
+          }
+          throw error;
+        }
+      }
+      return json({ requested: true });
     }
 
     if (action === "bibliotheque") {
