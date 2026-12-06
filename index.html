@@ -8,11 +8,28 @@
 <title>AfroCuisine Pas à Pas</title>
 <link rel="stylesheet" href="style.css">
 <script src="reveal.js" defer></script>
+<style>
+.account-menu{position:relative}
+.account-menu summary{cursor:pointer;white-space:nowrap;color:var(--vert);font-weight:720}
+.account-menu summary:focus-visible{outline:3px solid var(--ocre);outline-offset:4px}
+.account-menu .account-links{position:absolute;z-index:10;inset-inline-end:0;min-width:10rem;padding:.35rem;background:var(--clair);border:1px solid var(--trait);border-radius:10px;box-shadow:0 6px 16px #21271d20}
+.account-menu .account-links a{display:block;padding:.45rem .65rem;border-radius:6px;white-space:nowrap}
+.account-menu .account-links a:hover{background:#dce4d6}
+@media(max-width:600px){.account-menu .account-links{position:static;margin-top:.35rem}}
+</style>
 </head>
 <body>
 <header class="frame bar">
   <a class="brand" href="./">AfroCuisine <span>Pas à Pas</span></a>
-  <nav aria-label="Navigation principale"><a href="#recettes">Recettes</a><a href="#programme">La semaine</a><a href="#offres">Abonnements</a><a href="omelette.html" class="button secondary">Essayer un cours</a></nav>
+  <nav aria-label="Navigation principale"><a href="#recettes">Recettes</a><a href="#programme">La semaine</a><a href="#offres">Abonnements</a><a href="omelette.html" class="button secondary">Essayer un cours</a>
+    <details class="account-menu">
+      <summary>Mon compte</summary>
+      <div class="account-links">
+        <a href="https://afrocuisine-pas-a-pas.pages.dev/?compte=creer#compte">Créer un compte</a>
+        <a href="https://afrocuisine-pas-a-pas.pages.dev/?compte=connexion#compte">Se connecter</a>
+      </div>
+    </details>
+  </nav>
 </header>
 <main class="frame">
   <section class="hero">
