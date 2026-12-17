@@ -18,6 +18,16 @@
     height: 200%;
     max-width: none;
   }
+  .ingredient-pin {
+    width: clamp(1.25rem, 4vw, 1.8rem);
+    height: clamp(1.25rem, 4vw, 1.8rem);
+    font-size: .75rem;
+  }
+  .ingredient-key {
+    columns: 2;
+    padding-left: 1.5rem;
+  }
+  .ingredient-key li { break-inside: avoid; }
 </style>
 <script src="petit-dejeuner.js" defer></script>
 </head>
@@ -41,9 +51,34 @@
     <div class="breakfast-grid">
       <figure>
         <div class="breakfast-photo">
-          <img src="images/poulet-braise-guide.webp" class="guide-photo" style="--column:0;--row:0" alt="Poulet, oignon, ail, poireau, citron, gingembre, persil et bols d’épices" width="510" height="510" loading="lazy">
+          <img src="images/poulet-braise-guide.webp" class="guide-photo" style="--column:0;--row:0" alt="Photo des ingrédients. La légende ci-dessous identifie les onze repères." width="510" height="510" loading="lazy">
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:10%;--pin-y:29%">1</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:31%;--pin-y:28%">2</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:53%;--pin-y:28%">3</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:81%;--pin-y:51%">4</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:9%;--pin-y:55%">5</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:32%;--pin-y:53%">6</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:54%;--pin-y:53%">7</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:9%;--pin-y:76%">8</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:26%;--pin-y:76%">9</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:42%;--pin-y:76%">10</span>
+          <span class="breakfast-pin ingredient-pin" aria-hidden="true" style="--pin-x:59%;--pin-y:76%">11</span>
         </div>
-        <figcaption>Pour les courses, repère notamment la rondelle, le pèbè et le djansang dans une épicerie africaine. Vérifie les noms sur les sachets.</figcaption>
+        <figcaption>Repères sur la photo. Pour les épices, vérifie aussi le nom sur le sachet.</figcaption>
+        <ol class="ingredient-key">
+          <li>Ail</li>
+          <li>Oignon</li>
+          <li>Blanc de poireau</li>
+          <li>Poulet</li>
+          <li>Gingembre</li>
+          <li>Citron</li>
+          <li>Persil</li>
+          <li>Poivre blanc</li>
+          <li>Djansang</li>
+          <li>Pèbè</li>
+          <li>Rondelle</li>
+        </ol>
+        <p>À ajouter au panier : huile, eau, sel, cubes d’assaisonnement et moutarde facultative.</p>
       </figure>
     </div>
     <p>Un saladier, un mixeur, deux petits bols, un pinceau, une pince et un thermomètre de cuisine.</p>
