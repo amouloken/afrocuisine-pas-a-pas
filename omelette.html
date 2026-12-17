@@ -46,11 +46,26 @@
   ul{padding-left:1.2em}
   footer{padding:10px 0 24px}
   a{color:var(--vert)}
+  .recipe-menu{margin:0;gap:.4rem .9rem;font-size:.95rem}
+  .recipe-menu a{color:var(--encre);text-decoration:none;padding:.2em 0;border-bottom:2px solid transparent}
+  .recipe-menu a:hover{border-bottom-color:var(--trait)}
+  .recipe-menu a[aria-current="page"]{color:var(--ocre);font-weight:720;border-bottom-color:var(--ocre)}
+  .other-recipes{margin:28px 0 8px}
+  .other-recipes ul{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}
+  .other-recipes a{display:inline-block;text-decoration:none;font-weight:720;border:1px solid var(--vert);border-radius:10px;padding:.64rem .95rem}
   @media(max-width:700px){.layout{grid-template-columns:1fr}.photo{aspect-ratio:1.3}.intro{padding-top:20px}}
 </style>
 </head>
 <body>
-<header><div class="wrap bar"><a class="brand" href="index.html">← AfroCuisine Pas à Pas</a><span class="small">Atelier gratuit</span></div></header>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html#recettes">← AfroCuisine Pas à Pas</a>
+  <nav class="recipe-menu" aria-label="Autres recettes">
+    <a href="omelette.html" aria-current="page">Omelette</a>
+    <a href="crepes.html">Crêpes</a>
+    <a href="gaufres.html">Gaufres</a>
+    <a href="poulet-braise.html">Poulet braisé</a>
+  </nav>
+</div></header>
 <main class="wrap">
   <div class="intro">
     <p class="eyebrow">Cuisine camerounaise et gestes du quotidien</p>
@@ -77,6 +92,15 @@
         <button type="button" class="primary" id="next">Étape faite · Suivant</button>
       </div>
     </article>
+  </section>
+  <section class="other-recipes" aria-labelledby="autres-recettes">
+    <h2 id="autres-recettes">Autres recettes</h2>
+    <ul>
+      <li><a href="crepes.html">Crêpes</a></li>
+      <li><a href="gaufres.html">Gaufres</a></li>
+      <li><a href="poulet-braise.html">Poulet braisé</a></li>
+      <li><a href="index.html#recettes">Toutes les recettes</a></li>
+    </ul>
   </section>
   <footer class="small">
     <p>Les images photoréalistes servent de repères. Elles sont générées et annotées pour ce cours. La progression se conserve dans ce navigateur lorsque son stockage local est disponible.</p>
