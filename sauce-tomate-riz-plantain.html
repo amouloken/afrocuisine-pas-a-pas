@@ -9,10 +9,13 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="petit-dejeuner.css">
 <style>
-  .dish-cover { max-width: 420px; border-radius: 1rem; display: block; width: 100%; height: auto; }
+  .ingredient-key { columns: 2; padding-left: 1.5rem; }
+  .ingredient-key li { break-inside: avoid; }
+  .credits { font-size: .85rem; }
+  .credits li { margin: .2rem 0; }
+  .breakfast-pin.small-pin { width: 1.7rem; height: 1.7rem; font-size: .8rem; }
   .breakfast-ingredients .breakfast-grid ul { columns: 1; }
   .breakfast-step h2 { margin-top: 0; }
-  .breakfast-step .text { max-width: 70ch; }
 </style>
 <script src="petit-dejeuner.js" defer></script>
 </head>
@@ -61,47 +64,111 @@
         </ul>
       </div>
       <figure>
-        <img class="dish-cover" src="images/sauce-tomate-riz-plantain.svg" alt="Illustration : riz blanc nappé de sauce tomate et frites de plantain dans une assiette" width="600" height="600">
-        <figcaption>Illustration du plat.</figcaption>
+        <div class="breakfast-photo">
+          <img src="images/riz-sauce-ingredients.webp" alt="Photos des ingrédients principaux. La légende ci-dessous identifie les six repères." width="960" height="640" loading="lazy">
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:17%;--pin-y:25%">1</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:50%;--pin-y:25%">2</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:83%;--pin-y:25%">3</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:17%;--pin-y:75%">4</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:50%;--pin-y:75%">5</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:83%;--pin-y:75%">6</span>
+        </div>
+        <figcaption>Repères sur la photo.</figcaption>
+        <ol class="ingredient-key">
+          <li>Tomates</li>
+          <li>Oignon</li>
+          <li>Ail</li>
+          <li>Gingembre</li>
+          <li>Plantains bien mûrs</li>
+          <li>Riz long (ici déjà cuit)</li>
+        </ol>
       </figure>
     </div>
     <p>Un mixeur, une casserole avec couvercle pour le riz, une grande poêle ou une marmite pour la sauce, une poêle profonde pour les plantains, une écumoire et du papier absorbant.</p>
   </details>
   <section class="breakfast-step" aria-labelledby="titre-1">
-    <div class="text">
+    <div class="breakfast-grid">
+      <figure>
+        <div class="breakfast-photo">
+          <img src="images/riz-sauce-etape-1.webp" alt="Tomates, oignon, ail et gingembre à mixer" width="960" height="720" loading="lazy">
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:25%;--pin-y:25%">1</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:75%;--pin-y:25%">2</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:25%;--pin-y:75%">3</span>
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:75%;--pin-y:75%">4</span>
+        </div>
+        <figcaption>Les repères 1 à 4 vont dans le mixeur.</figcaption>
+      </figure>
+      <div>
       <h2 tabindex="-1" id="titre-1">1. Préparer les légumes</h2>
       <p>Lave les tomates et retire le pédoncule. Épluche l’oignon, l’ail et le gingembre. Coupe la moitié de l’oignon en petits dés et garde-la de côté.</p>
       <p>Mixe les tomates avec l’autre moitié de l’oignon, l’ail, le gingembre et le poivron si tu en mets. Tu obtiens une purée lisse.</p>
+      </div>
     </div>
   </section>
   <section class="breakfast-step" aria-labelledby="titre-2">
-    <div class="text">
+    <div class="breakfast-grid">
+      <figure>
+        <div class="breakfast-photo">
+          <img src="images/riz-sauce-etape-2.webp" alt="Sauce tomate qui mijote dans une poêle en fonte" width="960" height="720" loading="lazy">
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:40%;--pin-y:72%">2</span>
+        </div>
+        <figcaption>La sauce est prête quand elle a épaissi.</figcaption>
+      </figure>
+      <div>
       <h2 tabindex="-1" id="titre-2">2. Faire mijoter la sauce</h2>
       <p>Chauffe l’huile à feu moyen. Fais revenir les dés d’oignon 3 à 4 minutes jusqu’à ce qu’ils soient tendres. Ajoute le concentré de tomate et remue 1 minute.</p>
       <p>Verse la purée de tomates. Ajoute le cube émietté, le laurier, le thym et le piment entier sans le percer. Baisse le feu, couvre à moitié et laisse mijoter 25 à 30 minutes en remuant de temps en temps.</p>
       <p class="breakfast-check"><strong>Repère</strong> · La sauce est prête quand elle a épaissi et que l’huile remonte un peu sur les bords. Goûte, puis ajuste le sel et le poivre. Retire le piment et le laurier avant de servir.</p>
+      </div>
     </div>
   </section>
   <section class="breakfast-step" aria-labelledby="titre-3">
-    <div class="text">
+    <div class="breakfast-grid">
+      <figure>
+        <div class="breakfast-photo">
+          <img src="images/riz-sauce-etape-3.webp" alt="Riz blanc cuit et égrené dans une assiette" width="960" height="720" loading="lazy">
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:73%;--pin-y:55%">3</span>
+        </div>
+        <figcaption>Le riz cuit doit être tendre et bien égrené.</figcaption>
+      </figure>
+      <div>
       <h2 tabindex="-1" id="titre-3">3. Cuire le riz</h2>
       <p>Pendant que la sauce mijote, rince le riz deux ou trois fois jusqu’à ce que l’eau soit presque claire. Porte les 3 verres d’eau salée à ébullition, ajoute le riz, couvre et laisse cuire à feu doux 12 à 15 minutes.</p>
       <p>Éteins le feu et laisse reposer 5 minutes sans ouvrir. Égrène à la fourchette. Si ton paquet indique un autre temps de cuisson, suis le paquet.</p>
+      </div>
     </div>
   </section>
   <section class="breakfast-step" aria-labelledby="titre-4">
-    <div class="text">
+    <div class="breakfast-grid">
+      <figure>
+        <div class="breakfast-photo">
+          <img src="images/riz-sauce-etape-4.webp" alt="Rondelles de plantain qui dorent dans une poêle" width="960" height="720" loading="lazy">
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:20%;--pin-y:70%">4</span>
+        </div>
+        <figcaption>Une seule couche, sans serrer les morceaux.</figcaption>
+      </figure>
+      <div>
       <h2 tabindex="-1" id="titre-4">4. Frire les plantains</h2>
       <p>Coupe les deux bouts des plantains, incise la peau sur toute la longueur et retire-la. Coupe les plantains en biais en tranches d’environ 1 cm.</p>
       <p>Chauffe environ 2 cm d’huile dans une poêle profonde à feu moyen. Plonge un petit morceau pour tester : il doit grésiller tout de suite. Fais frire les tranches en une seule couche, 2 à 3 minutes de chaque côté, jusqu’à ce qu’elles soient bien dorées. Égoutte-les sur du papier absorbant et sale-les légèrement.</p>
       <p class="breakfast-check"><strong>Sécurité</strong> · Ne quitte pas la poêle des yeux, tourne le manche vers l’intérieur et ne verse jamais d’eau sur l’huile chaude. Si l’huile s’enflamme, éteins le feu et couvre la poêle avec un couvercle.</p>
+      </div>
     </div>
   </section>
   <section class="breakfast-step" aria-labelledby="titre-5">
-    <div class="text">
+    <div class="breakfast-grid">
+      <figure>
+        <div class="breakfast-photo">
+          <img src="images/riz-sauce-etape-5.webp" alt="Riz en dôme à gauche et plantains frits dorés à droite" width="960" height="720" loading="lazy">
+          <span class="breakfast-pin" aria-hidden="true" style="--pin-x:24%;--pin-y:28%">5</span>
+        </div>
+        <figcaption>Riz en dôme, sauce dessus et plantains à côté.</figcaption>
+      </figure>
+      <div>
       <h2 tabindex="-1" id="titre-5">5. Servir</h2>
       <p>Mets le riz dans l’assiette, nappe-le de sauce tomate et dispose les frites de plantain à côté. Tu peux ajouter du poulet, du poisson ou un œuf dur.</p>
       <p>Mets les restes au frigo dans les 2 heures, dans une boîte fermée, et mange-les dans les 3 jours. Réchauffe le riz jusqu’à ce qu’il soit bien chaud partout.</p>
+      </div>
     </div>
   </section>
   <nav class="step-navigation" aria-label="Progression de la recette" hidden>
@@ -122,6 +189,23 @@
       <li><a class="button secondary" href="index.html#recettes">Toutes les recettes</a></li>
     </ul>
   </section>
+  <details class="credits">
+    <summary>Crédits des photos (licences libres, Wikimedia Commons)</summary>
+    <p>Photos recadrées et assemblées pour la recette. Les montages sont partagés sous la même licence que les photos d’origine.</p>
+    <ul>
+      <li>Tomates · Softeis · <a href="https://commons.wikimedia.org/wiki/File:Tomato_je.jpg">CC BY-SA 3.0</a></li>
+      <li>Oignon · Colin · <a href="https://commons.wikimedia.org/wiki/File:Onion_on_White.JPG">CC BY-SA 3.0</a></li>
+      <li>Ail · Donovan Govan · <a href="https://commons.wikimedia.org/wiki/File:Garlic.jpg">CC BY-SA 3.0</a></li>
+      <li>Gingembre · BogTar201213 · <a href="https://commons.wikimedia.org/wiki/File:Ginger_root.jpg">CC BY-SA 4.0</a></li>
+      <li>Plantains mûrs · Rhodadara · <a href="https://commons.wikimedia.org/wiki/File:A_ripe_plantain.jpg">CC BY-SA 4.0</a></li>
+      <li>Riz cuit · Judgefloro · <a href="https://commons.wikimedia.org/wiki/File:804Cooked_rice.jpg">CC0</a></li>
+      <li>Sauce tomate · Michael Hoy · <a href="https://commons.wikimedia.org/wiki/File:Homemade_tomato_sauce.jpg">CC BY 2.0</a></li>
+      <li>Plantains à la poêle · Dmitri Lytov · <a href="https://commons.wikimedia.org/wiki/File:Fried_plantains.jpg">CC BY-SA 3.0</a></li>
+      <li>Riz en dôme · Coco lago · <a href="https://commons.wikimedia.org/wiki/File:Crevettes_saut%C3%A9es_%C3%A0_la_Camerounaise_et_son_riz_blanc.jpg">CC BY-SA 4.0</a></li>
+      <li>Plantains frits · Setor33 · <a href="https://commons.wikimedia.org/wiki/File:Dodo_fried.jpg">CC0</a></li>
+    </ul>
+    <p>Licences : <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a> · <a href="https://creativecommons.org/licenses/by/2.0/deed.fr">CC BY 2.0</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.fr">CC0</a></p>
+  </details>
   <p>Repères de sécurité · <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">FoodSafety.gov</a></p>
 </main>
 </body>
