@@ -15,4 +15,9 @@
 .step-navigation .controls{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.85rem}
 .step-navigation button:disabled{opacity:.5;cursor:default}
 .breakfast-step[hidden],.step-navigation[hidden]{display:none}
+.recipe-menu{gap:.4rem .9rem;font-size:.95rem}
+.recipe-menu a{padding:.2em 0;border-bottom:2px solid transparent}
+.recipe-menu a:hover{border-bottom-color:var(--trait)}
+.recipe-menu a[aria-current="page"]{color:var(--ocre);font-weight:720;border-bottom-color:var(--ocre)}
+.other-recipes ul{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}
 @media(max-width:680px){.breakfast-grid{grid-template-columns:1fr}.breakfast-ingredients ul{columns:1}}

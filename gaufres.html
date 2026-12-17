@@ -11,7 +11,15 @@
 <script src="petit-dejeuner.js" defer></script>
 </head>
 <body data-recipe="gaufres">
-<header><div class="wrap bar"><a class="brand" href="index.html#recettes">← AfroCuisine Pas à Pas</a></div></header>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html#recettes">← AfroCuisine Pas à Pas</a>
+  <nav class="recipe-menu" aria-label="Autres recettes">
+    <a href="omelette.html">Omelette</a>
+    <a href="crepes.html">Crêpes</a>
+    <a href="gaufres.html" aria-current="page">Gaufres</a>
+    <a href="poulet-braise.html">Poulet braisé</a>
+  </nav>
+</div></header>
 <main class="wrap">
   <div class="breakfast-intro">
     <p class="kicker">Atelier gratuit · Petit-déjeuner</p>
@@ -112,6 +120,15 @@
       <button class="button" type="button" data-next>Étape faite · Suivant</button>
     </div>
   </nav>
+  <section class="other-recipes" aria-labelledby="autres-recettes">
+    <h2 id="autres-recettes">Autres recettes</h2>
+    <ul>
+      <li><a class="button secondary" href="omelette.html">Omelette</a></li>
+      <li><a class="button secondary" href="crepes.html">Crêpes</a></li>
+      <li><a class="button secondary" href="poulet-braise.html">Poulet braisé</a></li>
+      <li><a class="button secondary" href="index.html#recettes">Toutes les recettes</a></li>
+    </ul>
+  </section>
   <p>Photos générées et annotées pour illustrer les gestes.</p>
   <p><a href="crepes.html">Voir aussi les crêpes fines</a></p>
 </main>
