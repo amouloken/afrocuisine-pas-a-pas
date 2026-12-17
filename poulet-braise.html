@@ -28,11 +28,26 @@
     padding-left: 1.5rem;
   }
   .ingredient-key li { break-inside: avoid; }
+  .recipe-menu { gap: .4rem .9rem; font-size: .95rem; }
+  .recipe-menu a { padding: .2em 0; border-bottom: 2px solid transparent; }
+  .recipe-menu a:hover { border-bottom-color: var(--trait); }
+  .recipe-menu a[aria-current="page"] { color: var(--ocre); font-weight: 720; border-bottom-color: var(--ocre); }
+  .chili-sauce summary { cursor: pointer; color: var(--vert); }
+  .chili-sauce summary h3 { display: inline; }
+  .other-recipes ul { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; }
 </style>
 <script src="petit-dejeuner.js" defer></script>
 </head>
 <body data-recipe="poulet-braise">
-<header><div class="wrap bar"><a class="brand" href="index.html#recettes">← AfroCuisine Pas à Pas</a></div></header>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html#recettes">← AfroCuisine Pas à Pas</a>
+  <nav class="recipe-menu" aria-label="Autres recettes">
+    <a href="omelette.html">Omelette</a>
+    <a href="crepes.html">Crêpes</a>
+    <a href="gaufres.html">Gaufres</a>
+    <a href="poulet-braise.html" aria-current="page">Poulet braisé</a>
+  </nav>
+</div></header>
 <main class="wrap">
   <div class="breakfast-intro">
     <h1>Poulet braisé au charbon ou au four</h1>
@@ -165,8 +180,23 @@
       <div>
         <h2 tabindex="-1" id="titre-5">5. Garnir et servir</h2>
         <p>Dépose le poulet sur un plateau propre. Émince le demi-oignon restant en lamelles et mélange-les avec une cuillère à soupe d’huile. Dispose-les sur le poulet et sers avec l’accompagnement de ton choix.</p>
-        <h3>Piment en accompagnement</h3>
-        <p>Ingrédients transmis · piment, ail et oignons.</p>
+        <details class="chili-sauce" open>
+          <summary><h3>Piment en accompagnement</h3></summary>
+          <p>Pour un petit bol · 15 minutes</p>
+          <ul>
+            <li>8 à 10 piments frais (moins si tu crains le fort)</li>
+            <li>2 gousses d’ail</li>
+            <li>1 oignon</li>
+            <li>4 c. à soupe d’huile</li>
+            <li>1 pincée de sel</li>
+          </ul>
+          <ol>
+            <li>Mets des gants ou lave-toi bien les mains après avoir touché les piments, et ne te frotte pas les yeux.</li>
+            <li>Retire les queues des piments, épluche l’ail et l’oignon, puis mixe le tout avec 1 c. à soupe d’huile.</li>
+            <li>Chauffe le reste d’huile à feu doux, ajoute le mélange et le sel, et remue pendant 8 à 10 minutes jusqu’à ce que le piment fonce légèrement.</li>
+            <li>Laisse refroidir, verse dans un pot propre et garde-le au frigo. Consomme-le dans les 4 jours.</li>
+          </ol>
+        </details>
       </div>
     </div>
   </section>
@@ -178,6 +208,15 @@
       <button class="button" type="button" data-next>Étape faite · Suivant</button>
     </div>
   </nav>
+  <section class="other-recipes" aria-labelledby="autres-recettes">
+    <h2 id="autres-recettes">Autres recettes</h2>
+    <ul>
+      <li><a class="button secondary" href="omelette.html">Omelette</a></li>
+      <li><a class="button secondary" href="crepes.html">Crêpes</a></li>
+      <li><a class="button secondary" href="gaufres.html">Gaufres</a></li>
+      <li><a class="button secondary" href="index.html#recettes">Toutes les recettes</a></li>
+    </ul>
+  </section>
   <p>Photos générées et annotées pour illustrer la recette.</p>
   <p>Repères d’hygiène et de cuisson · <a href="https://www.cdc.gov/food-safety/foods/chicken.html">CDC</a> · <a href="https://ask.fsis.usda.gov/article/What-is-the-safe-way-to-marinate-poultry">USDA</a></p>
 </main>
